@@ -1,0 +1,24 @@
+{
+  "title": "When torn edges mislead. Six proposed joins in biblical manuscripts",
+  "abstract": "Four of five proposed Cambridge matches ranked first in an outline test. A documented pair scored zero, as did a proposed Exodus join with a cancelled line on the reverse. We give the comparisons and a separate cross-library scroll test.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4303"
+    }
+  ],
+  "keywords": [
+    "Cairo Geniza",
+    "Cairo Genizah",
+    "biblical manuscripts",
+    "fragment matching",
+    "Torah scrolls",
+    "Hallel",
+    "Chronicles"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:3ed68fbd65ea11fd2c8d346bfb4d9ca64d6c18f2faa66111ace1c42010906428"
+    }
+  ]
+}
