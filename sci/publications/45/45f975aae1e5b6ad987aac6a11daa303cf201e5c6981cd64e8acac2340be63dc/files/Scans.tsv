@@ -1,0 +1,4 @@
+case	library	shelfmark	NLI_record	image	width_px	height_px	scan_url	sha256
+Lease	CUL	T-S 8J6.2	990051225200205171	1	1304	2000	https://images.lib.cam.ac.uk/iiif/MS-TS-00008-J-00006-00002-000-00001.jp2/full/1800,/0/default.jpg	d92d5e7128bfab0a4d7231480ce7a3b619a42ee81d3c66947715f77d17016ae5
+Lease	CUL	T-S 8J6.2	990051225200205171	2	1320	2000	https://images.lib.cam.ac.uk/iiif/MS-TS-00008-J-00006-00002-000-00002.jp2/full/2000,/0/default.jpg	6dcb953dcabdacdc3e6e72d53efa20286bc699f22e94d7f22f955cf3bc7bac5a
+Lease	JTS	ENA 2558.19	990053173680205171	1	3600	5892	https://iiif-cloud.princeton.edu/iiif/2/6b%2Fa1%2F6b%2F6ba16b493bf24266b0751c92953ca558%2Fintermediate_file/full/3600,/0/default.jpg	066fd0cedfb57f48562d17d93e9358f0547b43ce3a38dfd725372aed9731c385
