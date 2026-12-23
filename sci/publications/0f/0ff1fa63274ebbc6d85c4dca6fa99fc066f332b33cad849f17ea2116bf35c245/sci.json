@@ -1,0 +1,24 @@
+{
+  "title": "A beadle’s blessing as a key to seven calendar columns",
+  "abstract": "One guide explains the signs for seven kinds of leap year. A separate table appears to use the same words in the same order. Only one assignment fits all 110 clear cells. A second, independent proposal joins two pieces of a letter explaining a 1,007-year calendar.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4303"
+    }
+  ],
+  "keywords": [
+    "Cairo Geniza",
+    "Cairo Genizah",
+    "ENA 3616.32",
+    "ENA 2857.58",
+    "T-S AS 158.8",
+    "Rylands A 171",
+    "Jewish calendar"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:4b0e10899474aff890fc5de982d519f17e7205c71940a5757b1abf46e3953282"
+    }
+  ]
+}
