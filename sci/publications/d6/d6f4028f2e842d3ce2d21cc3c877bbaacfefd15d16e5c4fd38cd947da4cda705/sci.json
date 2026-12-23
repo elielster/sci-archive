@@ -1,0 +1,25 @@
+{
+  "title": "Which Cairo Geniza fragments belong to the same manuscript?",
+  "abstract": "Spot torn edges and stray leaves that once formed a single document.",
+  "categories": [
+    {
+      "scheme": "sciscape",
+      "code": "campaign"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4303"
+    }
+  ],
+  "keywords": [
+    "Cairo Geniza",
+    "Cairo Genizah",
+    "manuscripts",
+    "fragment joins"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:72ada801ab189ae1a2c15ae98ec8e7884f5efae57e24d7b17c88436c8e5650ee"
+    }
+  ]
+}
