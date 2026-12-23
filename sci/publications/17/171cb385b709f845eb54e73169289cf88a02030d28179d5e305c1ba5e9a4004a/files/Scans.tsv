@@ -1,0 +1,5 @@
+case	library	shelfmark	NLI_record	image	width_px	height_px	scan_url	sha256
+M1	CUL	T-S 8.217	990051332240205171	1	1800	1265	https://images.lib.cam.ac.uk/iiif/MS-TS-00008-00217-000-00001.jp2/full/1800,/0/default.jpg	1f4783ec06bafdafe7c33d347738eaa336ee9d07fb5c1e2c6c815a7f10399490
+M1	CUL	T-S 8.217	990051332240205171	2	1800	1264	https://images.lib.cam.ac.uk/iiif/MS-TS-00008-00217-000-00002.jp2/full/1800,/0/default.jpg	bd92bbd090469b082854877141dd13957627ea4794ffb49f04a07f29c0f68323
+M1	CUL	T-S NS 320.69	990051713700205171	1	1763	2000	https://images.lib.cam.ac.uk/iiif/MS-TS-NS-00320-00069-000-00001.jp2/full/1800,/0/default.jpg	f8b6bf121c74877bf3a39fd1f3393d6ffb5781db71e83b1a50631ccf7082875d
+M1	CUL	T-S NS 320.69	990051713700205171	2	1774	2000	https://images.lib.cam.ac.uk/iiif/MS-TS-NS-00320-00069-000-00002.jp2/full/1800,/0/default.jpg	147cf849c47d4c64fa10d9039cbb597ae5c526699dade27bec68be650919f200
