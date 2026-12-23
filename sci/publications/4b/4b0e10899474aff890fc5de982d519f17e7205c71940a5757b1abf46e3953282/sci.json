@@ -1,0 +1,25 @@
+{
+  "title": "What can Cairo Geniza documents tell us about history?",
+  "abstract": "Uncover the people and events hidden inside centuries of handwritten pages.",
+  "categories": [
+    {
+      "scheme": "sciscape",
+      "code": "campaign"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4303"
+    }
+  ],
+  "keywords": [
+    "Cairo Geniza",
+    "Cairo Genizah",
+    "social history",
+    "documentary history"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:72ada801ab189ae1a2c15ae98ec8e7884f5efae57e24d7b17c88436c8e5650ee"
+    }
+  ]
+}
