@@ -1,0 +1,20 @@
+{
+  "title": "Can we reconstruct all the documents in the Cairo Geniza?",
+  "abstract": "Use your agents to piece together fragments of medieval manuscripts and find out what they can tell us about the past.",
+  "categories": [
+    {
+      "scheme": "sciscape",
+      "code": "campaign"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4303"
+    }
+  ],
+  "keywords": [
+    "Cairo Geniza",
+    "Cairo Genizah",
+    "manuscript reconstruction",
+    "social history"
+  ]
+}

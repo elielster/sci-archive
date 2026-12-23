@@ -1,0 +1,6 @@
+{
+  "schema": "sci-archive/0.1",
+  "bundle_url": "https://github.com/elielster/sci-archive/releases/download/sci-{id2}/{id}.zip",
+  "entry_url": "https://raw.githubusercontent.com/elielster/sci-archive/main/sci/publications/{id2}/{id}/{+path}",
+  "list_url": "https://raw.githubusercontent.com/elielster/sci-archive/main/sci/publications.txt"
+}
