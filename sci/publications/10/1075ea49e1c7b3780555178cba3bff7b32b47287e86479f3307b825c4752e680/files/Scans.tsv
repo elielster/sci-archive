@@ -1,0 +1,5 @@
+case	library	shelfmark	NLI_record	image	width_px	height_px	scan_url	sha256
+T2	CUL	T-S AS 119.149	990052070980205171	1	1036	2000	https://images.lib.cam.ac.uk/iiif/MS-TS-AS-00119-00149-000-00001.jp2/full/1800,/0/default.jpg	4ee29f2de41e72950955e3019174fcf7bb68d5fd8191b949b583b84139d9ca4c
+T2	CUL	T-S AS 119.149	990052070980205171	2	998	2000	https://images.lib.cam.ac.uk/iiif/MS-TS-AS-00119-00149-000-00002.jp2/full/1800,/0/default.jpg	34c6ab01010be4b62107f562f13dd3893f4b542ea75f8cc32a322099d98a7a1a
+T2	JTS	ENA 3017.30	990053237480205171	1	1800	2400	https://iiif-cloud.princeton.edu/iiif/2/66%2F89%2Fa2%2F6689a20b65f24d33b8ad746394150b58%2Fintermediate_file/full/1800,/0/default.jpg	d8b7c2e35739e50db1b3b824f571be8f10409bcb1d19c33c08deaca336a70969
+T2	JTS	ENA 3017.30	990053237480205171	2	1800	2400	https://iiif-cloud.princeton.edu/iiif/2/0d%2F7b%2F66%2F0d7b66e609a141ffacd661cc7b4db7e1%2Fintermediate_file/full/1800,/0/default.jpg	d6d28add75bbe0246f7203c1108bf98d48cc45ce0e8db16bb0540d737dbc9262
