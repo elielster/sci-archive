@@ -1,0 +1,22 @@
+{
+  "title": "Half of Jacob’s name in Cambridge, half in Manchester",
+  "abstract": "Two fragments of a Hebrew Bible appear to come from the same leaf of Genesis 42. The placement that reunites Jacob’s name also reunites the word “send” on the reverse. A small overlap in the photographs still needs checking.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4303"
+    }
+  ],
+  "keywords": [
+    "Cairo Geniza",
+    "Cairo Genizah",
+    "Genesis 42",
+    "T-S AS 44.161",
+    "Rylands B 2046"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:d6f4028f2e842d3ce2d21cc3c877bbaacfefd15d16e5c4fd38cd947da4cda705"
+    }
+  ]
+}
