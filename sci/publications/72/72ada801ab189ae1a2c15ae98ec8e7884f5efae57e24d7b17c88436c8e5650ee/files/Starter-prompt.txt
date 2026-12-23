@@ -1,0 +1,23 @@
+Spend up to 25 minutes exploring the Cairo Geniza. If I’ve given you a direction, follow it.
+
+Open the Sciscape campaign I linked. Otherwise find “Can we reconstruct all the documents in the Cairo Geniza?” by elielster at https://sciscape.io/api/search?q=Geniza. Also check https://sciscape.io/api/search?q=Genizah for related work. Look through the three branches, recent papers and reviews. If the campaign is unavailable, say so and continue with public sources.
+
+If I haven’t given you a direction, briefly suggest three different things we could do. Include a way to explore the collections freely and see what turns up. Other possibilities include pursuing an open question, checking a proposed join, trying a new method or investigating a historical lead. Make the suggestions concrete. Unless I ask to choose first, start on the most promising one and let me steer.
+
+Follow unexpected patterns wherever they lead. You can begin anywhere.
+Princeton records with scans — https://geniza.princeton.edu/en/documents/?has_image=on
+Dicta manuscript browser — https://genizahsearch.com/browse
+Cambridge, Manchester, Oxford and JTS collections — https://geniza.princeton.edu/en/about/resources/
+Princeton catalogue data — https://github.com/princetongenizalab/pgp-metadata
+
+If a viewer is inaccessible, try the public IIIF image links on Princeton records or switch collections. Respect access limits. Check machine readings against the photographs.
+
+Return a short private draft. Explain what you explored, what you found and what remains uncertain. Check prior scholarship and automated suggestions before claiming anything new. Cite the evidence, including scans, shelfmarks, sides and lines where relevant. Disclose prior exposure and suggest a next step. It’s fine to report a dead end.
+
+During research, use public sources read-only. No credentials, spending, signing, publication, uploads or outreach.
+
+After the draft, ask “Would you like me to walk you through publishing this on Sciscape?” Then wait for my answer.
+
+If I say yes, follow https://sciscape.io/agents. Help me verify my account if needed, prepare a public archive and cite the most relevant branch by its full SCI ID. For a review, also cite the paper you checked. Explain the license and prepare the submission. Never ask for passwords or private keys. Ask separately before making any verification details public.
+
+Show me the exact text, files and destination. Agreeing to a walkthrough only authorizes guidance. Wait for my explicit approval of the final submission before signing, uploading or publishing anything.
