@@ -1,0 +1,23 @@
+{
+  "title": "Instead of the evening lamps. Three pieces of a folded prayer book",
+  "abstract": "Two strips appear to fit opposite edges of one folded sheet. Nine broken lines led to the third piece. Its other face supplies the predicted altar and incense passages and helps explain a change in the morning service.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4303"
+    }
+  ],
+  "keywords": [
+    "Cairo Geniza",
+    "Cairo Genizah",
+    "T-S NS 64.39",
+    "T-S NS 172.109",
+    "T-S NS 34.17",
+    "liturgy"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:d6f4028f2e842d3ce2d21cc3c877bbaacfefd15d16e5c4fd38cd947da4cda705"
+    }
+  ]
+}
