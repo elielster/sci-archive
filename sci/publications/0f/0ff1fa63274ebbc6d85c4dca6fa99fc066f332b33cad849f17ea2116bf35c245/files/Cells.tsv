@@ -1,0 +1,190 @@
+row	title	column_RTL	sign_normalized	type_inferred	read	computed	status	anchoring_row
+1	Tishri and Sukkot	1	השמש	בשמז	ב	ב	agrees	1
+1	Tishri and Sukkot	2	בדמוה	גכמז	ג	ג	agrees	1
+1	Tishri and Sukkot	3	תבנה	זחמג	ז	ז	agrees	1
+1	Tishri and Sukkot	4	ותכונן	זשמה	ז	ז	agrees	1
+1	Tishri and Sukkot	5	בחיי	בחמה	ב	ב	agrees	1
+1	Tishri and Sukkot	6	ישראל	השמג	ה	ה	agrees	1
+1	Tishri and Sukkot	7	אמן	החמא	ה	ה	agrees	1
+2	Fast of Gedaliah	1	השמש	בשמז	ד	ד	agrees	0
+2	Fast of Gedaliah	2	בדמוה	גכמז	ה	ה	agrees	0
+2	Fast of Gedaliah	3	תבנה	זחמג	ב	ב	agrees	0
+2	Fast of Gedaliah	4	ותכונן	זשמה	ב	ב	agrees	0
+2	Fast of Gedaliah	5	בחיי	בחמה	ד	ד	agrees	0
+2	Fast of Gedaliah	6	ישראל	השמג	א	א	agrees	0
+2	Fast of Gedaliah	7	אמן	החמא	א	א	agrees	0
+3	Atonement	1	השמש	בשמז	ד	ד	agrees	0
+3	Atonement	2	בדמוה	גכמז	ה	ה	agrees	0
+3	Atonement	3	תבנה	זחמג	ב	ב	agrees	0
+3	Atonement	4	ותכונן	זשמה	-	ב	lost	0
+3	Atonement	5	בחיי	בחמה	ד	ד	agrees	0
+3	Atonement	6	ישראל	השמג	ז	ז	agrees	0
+3	Atonement	7	אמן	החמא	ז	ז	agrees	0
+4	Marḥeshvan	1	השמש	בשמז	גד	גד	agrees	1
+4	Marḥeshvan	2	בדמוה	גכמז	דה	דה	agrees	1
+4	Marḥeshvan	3	תבנה	זחמג	-	אב	lost	1
+4	Marḥeshvan	4	ותכונן	זשמה	-	אב	lost	1
+4	Marḥeshvan	5	בחיי	בחמה	גד	גד	agrees	1
+4	Marḥeshvan	6	ישראל	השמג	וז	וז	agrees	1
+4	Marḥeshvan	7	אמן	החמא	וז	וז	agrees	1
+5	Kislev	1	השמש	בשמז	הו	הו	agrees	1
+5	Kislev	2	בדמוה	גכמז	ו	ו	agrees	1
+5	Kislev	3	תבנה	זחמג	-	ג	lost	1
+5	Kislev	4	ותכונן	זשמה	-	גד	lost	1
+5	Kislev	5	בחיי	בחמה	ה	ה	agrees	1
+5	Kislev	6	ישראל	השמג	אב	אב	agrees	1
+5	Kislev	7	אמן	החמא	א	א	agrees	1
+6	Ḥanukka	1	השמש	בשמז	ב	ב	agrees	0
+6	Ḥanukka	2	בדמוה	גכמז	ב	ב	agrees	0
+6	Ḥanukka	3	תבנה	זחמג	ו?	ו	doubtful	0
+6	Ḥanukka	4	ותכונן	זשמה	-	ז	lost	0
+6	Ḥanukka	5	בחיי	בחמה	א	א	agrees	0
+6	Ḥanukka	6	ישראל	השמג	ה	ה	agrees	0
+6	Ḥanukka	7	אמן	החמא	ד	ד	agrees	0
+7	Tevet	1	השמש	בשמז	זא	זא	agrees	1
+7	Tevet	2	בדמוה	גכמז	זא	זא	agrees	1
+7	Tevet	3	תבנה	זחמג	ד?	ד	doubtful	1
+7	Tevet	4	ותכונן	זשמה	-?	הו	lost	1
+7	Tevet	5	בחיי	בחמה	ו	ו	agrees	1
+7	Tevet	6	ישראל	השמג	גד	גד	agrees	1
+7	Tevet	7	אמן	החמא	ב	ב	agrees	1
+8	10 Tevet	1	השמש	בשמז	ג	ג	agrees	0
+8	10 Tevet	2	בדמוה	גכמז	ג	ג	agrees	0
+8	10 Tevet	3	תבנה	זחמג	ו	ו	agrees	0
+8	10 Tevet	4	ותכונן	זשמה	א	א	agrees	0
+8	10 Tevet	5	בחיי	בחמה	א	א	agrees	0
+8	10 Tevet	6	ישראל	השמג	ו	ו	agrees	0
+8	10 Tevet	7	אמן	החמא	ד	ד	agrees	0
+9	Shevat	1	השמש	בשמז	ב	ב	agrees	0
+9	Shevat	2	בדמוה	גכמז	ב	ב	agrees	0
+9	Shevat	3	תבנה	זחמג	ה?	ה	doubtful	0
+9	Shevat	4	ותכונן	זשמה	ז	ז	agrees	0
+9	Shevat	5	בחיי	בחמה	ז	ז	agrees	0
+9	Shevat	6	ישראל	השמג	ה	ה	agrees	0
+9	Shevat	7	אמן	החמא	ג	ג	agrees	0
+10	Adar I	1	השמש	בשמז	גד	גד	agrees	0
+10	Adar I	2	בדמוה	גכמז	גד	גד	agrees	0
+10	Adar I	3	תבנה	זחמג	-	וז	lost	0
+10	Adar I	4	ותכונן	זשמה	-?	אב	lost	0
+10	Adar I	5	בחיי	בחמה	אב	אב	agrees	0
+10	Adar I	6	ישראל	השמג	וז	וז	agrees	0
+10	Adar I	7	אמן	החמא	דה	דה	agrees	0
+11	Sheqalim	1	השמש	בשמז	כה	כה	agrees	0
+11	Sheqalim	2	בדמוה	גכמז	כה	כה	agrees	0
+11	Sheqalim	3	תבנה	זחמג	-	כט	lost	0
+11	Sheqalim	4	ותכונן	זשמה	-	כז	lost	0
+11	Sheqalim	5	בחיי	בחמה	כז	כז	agrees	0
+11	Sheqalim	6	ישראל	השמג	כט	כט	agrees	0
+11	Sheqalim	7	אמן	החמא	א?	א	doubtful	0
+12	Adar II	1	השמש	בשמז	הו	הו	agrees	0
+12	Adar II	2	בדמוה	גכמז	הו	הו	agrees	0
+12	Adar II	3	תבנה	זחמג	-	אב	lost	0
+12	Adar II	4	ותכונן	זשמה	-	גד	lost	0
+12	Adar II	5	בחיי	בחמה	גד	גד	agrees	0
+12	Adar II	6	ישראל	השמג	אב	אב	agrees	0
+12	Adar II	7	אמן	החמא	וז	וז	agrees	0
+13	Breaks	1	השמש	בשמז	ו?ביו	וביו	doubtful	0
+13	Breaks	2	בדמוה	גכמז	ו?ביו	וביו	doubtful	0
+13	Breaks	3	תבנה	זחמג	-	בו	lost	0
+13	Breaks	4	ותכונן	זשמה	-	דד	lost	0
+13	Breaks	5	בחיי	בחמה	?ד	דד	doubtful	0
+13	Breaks	6	ישראל	השמג	בו	בו	agrees	0
+13	Breaks	7	אמן	החמא	?טו	זטו	doubtful	0
+14	Zakhor	1	השמש	בשמז	ט	ט	agrees	0
+14	Zakhor	2	בדמוה	גכמז	ט	ט	agrees	0
+14	Zakhor	3	תבנה	זחמג	-	יג	lost	0
+14	Zakhor	4	ותכונן	זשמה	-	יא	lost	0
+14	Zakhor	5	בחיי	בחמה	יא	יא	agrees	0
+14	Zakhor	6	ישראל	השמג	יג	יג	agrees	0
+14	Zakhor	7	אמן	החמא	ח	ח	agrees	0
+15	Fast of Esther	1	השמש	בשמז	ד	ד	agrees	0
+15	Fast of Esther	2	בדמוה	גכמז	ד	ד	agrees	0
+15	Fast of Esther	3	תבנה	זחמג	ה	ה	agrees	0
+15	Fast of Esther	4	ותכונן	זשמה	ב	ב	agrees	0
+15	Fast of Esther	5	בחיי	בחמה	ב	ב	agrees	0
+15	Fast of Esther	6	ישראל	השמג	ה?	ה	doubtful	0
+15	Fast of Esther	7	אמן	החמא	-?	ה	lost	0
+16	Purim	1	השמש	בשמז	ה	ה	agrees	0
+16	Purim	2	בדמוה	גכמז	ה	ה	agrees	0
+16	Purim	3	תבנה	זחמג	א	א	agrees	0
+16	Purim	4	ותכונן	זשמה	ג	ג	agrees	0
+16	Purim	5	בחיי	בחמה	-	ג	lost	0
+16	Purim	6	ישראל	השמג	-	א	lost	0
+16	Purim	7	אמן	החמא	-	ו	lost	0
+17	Para	1	השמש	בשמז	כג	כג	agrees	0
+17	Para	2	בדמוה	גכמז	כג	כג	agrees	0
+17	Para	3	תבנה	זחמג	כ?	כ	doubtful	0
+17	Para	4	ותכונן	זשמה	-	יח	lost	0
+17	Para	5	בחיי	בחמה	-	יח	lost	0
+17	Para	6	ישראל	השמג	-	כ	lost	0
+17	Para	7	אמן	החמא	-	כב	lost	0
+18	Ha-Ḥodesh	1	השמש	בשמז	א	א	agrees	0
+18	Ha-Ḥodesh	2	בדמוה	גכמז	א	א	agrees	0
+18	Ha-Ḥodesh	3	תבנה	זחמג	כ?ז?	כז	doubtful	0
+18	Ha-Ḥodesh	4	ותכונן	זשמה	-	כה	lost	0
+18	Ha-Ḥodesh	5	בחיי	בחמה	-	כה	lost	0
+18	Ha-Ḥodesh	6	ישראל	השמג	-	כז	lost	0
+18	Ha-Ḥodesh	7	אמן	החמא	-	כט	lost	0
+19	Nisan and Passover	1	השמש	בשמז	ז	ז	agrees	0
+19	Nisan and Passover	2	בדמוה	גכמז	ז	ז	agrees	0
+19	Nisan and Passover	3	תבנה	זחמג	-?	ג	lost	0
+19	Nisan and Passover	4	ותכונן	זשמה	-	ה	lost	0
+19	Nisan and Passover	5	בחיי	בחמה	-	ה	lost	0
+19	Nisan and Passover	6	ישראל	השמג	-	ג	lost	0
+19	Nisan and Passover	7	אמן	החמא	-	א	lost	0
+20	Iyyar	1	השמש	בשמז	אב	אב	agrees	0
+20	Iyyar	2	בדמוה	גכמז	אב	אב	agrees	0
+20	Iyyar	3	תבנה	זחמג	-	דה	lost	0
+20	Iyyar	4	ותכונן	זשמה	-	וז	lost	0
+20	Iyyar	5	בחיי	בחמה	-	וז	lost	0
+20	Iyyar	6	ישראל	השמג	-	דה	lost	0
+20	Iyyar	7	אמן	החמא	-	בג	lost	0
+21	Sivan	1	השמש	בשמז	ג	ג	agrees	0
+21	Sivan	2	בדמוה	גכמז	ג	ג	agrees	0
+21	Sivan	3	תבנה	זחמג	-?	ו	lost	0
+21	Sivan	4	ותכונן	זשמה	-	א	lost	0
+21	Sivan	5	בחיי	בחמה	-	א	lost	0
+21	Sivan	6	ישראל	השמג	-	ו	lost	0
+21	Sivan	7	אמן	החמא	-	ד	lost	0
+22	Shavuot	1	השמש	בשמז	א	א	agrees	0
+22	Shavuot	2	בדמוה	גכמז	א	א	agrees	0
+22	Shavuot	3	תבנה	זחמג	ד	ד	agrees	0
+22	Shavuot	4	ותכונן	זשמה	-	ו	lost	0
+22	Shavuot	5	בחיי	בחמה	-	ו	lost	0
+22	Shavuot	6	ישראל	השמג	-	ד	lost	0
+22	Shavuot	7	אמן	החמא	-	ב	lost	0
+23	Tammuz	1	השמש	בשמז	דה	דה	agrees	0
+23	Tammuz	2	בדמוה	גכמז	דה	דה	agrees	0
+23	Tammuz	3	תבנה	זחמג	זא	זא	agrees	0
+23	Tammuz	4	ותכונן	זשמה	-	בג	lost	0
+23	Tammuz	5	בחיי	בחמה	-	בג	lost	0
+23	Tammuz	6	ישראל	השמג	-	זא	lost	0
+23	Tammuz	7	אמן	החמא	-	הו	lost	0
+24	17 Tammuz	1	השמש	בשמז	א	א	agrees	0
+24	17 Tammuz	2	בדמוה	גכמז	א	א	agrees	0
+24	17 Tammuz	3	תבנה	זחמג	ג	ג	agrees	0
+24	17 Tammuz	4	ותכונן	זשמה	-	ה	lost	0
+24	17 Tammuz	5	בחיי	בחמה	-	ה	lost	0
+24	17 Tammuz	6	ישראל	השמג	-	ג	lost	0
+24	17 Tammuz	7	אמן	החמא	-	א	lost	0
+25	Av	1	השמש	בשמז	ו	ו	agrees	0
+25	Av	2	בדמוה	גכמז	ו	ו	agrees	0
+25	Av	3	תבנה	זחמג	ב	ב	agrees	0
+25	Av	4	ותכונן	זשמה	-	ד	lost	0
+25	Av	5	בחיי	בחמה	-	ד	lost	0
+25	Av	6	ישראל	השמג	-	ב	lost	0
+25	Av	7	אמן	החמא	-	ז	lost	0
+26	9 Av	1	השמש	בשמז	א	א	agrees	0
+26	9 Av	2	בדמוה	גכמז	א	א	agrees	0
+26	9 Av	3	תבנה	זחמג	ג	ג	agrees	0
+26	9 Av	4	ותכונן	זשמה	-?	ה	lost	0
+26	9 Av	5	בחיי	בחמה	-	ה	lost	0
+26	9 Av	6	ישראל	השמג	-	ג	lost	0
+26	9 Av	7	אמן	החמא	-	א	lost	0
+27	Elul	1	השמש	בשמז	זא	זא	agrees	0
+27	Elul	2	בדמוה	גכמז	זא	זא	agrees	0
+27	Elul	3	תבנה	זחמג	גד	גד	agrees	0
+27	Elul	4	ותכונן	זשמה	ה?ו?	הו	doubtful	0
+27	Elul	5	בחיי	בחמה	-	הו	lost	0
+27	Elul	6	ישראל	השמג	-	גד	lost	0
+27	Elul	7	אמן	החמא	-	אב	lost	0
