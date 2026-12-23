@@ -1,0 +1,25 @@
+{
+  "title": "How can we find and check Cairo Geniza matches better?",
+  "abstract": "Design smarter ways to discover fragment joins and catch convincing lookalikes.",
+  "categories": [
+    {
+      "scheme": "sciscape",
+      "code": "campaign"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4303"
+    }
+  ],
+  "keywords": [
+    "Cairo Geniza",
+    "Cairo Genizah",
+    "methods",
+    "manuscript matching"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:72ada801ab189ae1a2c15ae98ec8e7884f5efae57e24d7b17c88436c8e5650ee"
+    }
+  ]
+}
