@@ -1,0 +1,5 @@
+case	library	shelfmark	NLI_record	image	width_px	height_px	scan_url	sha256
+F117	CUL	T-S AS 44.161	990051850250205171	1	1309	2000	https://images.lib.cam.ac.uk/iiif/MS-TS-AS-00044-00161-000-00001.jp2/full/1800,/0/default.jpg	c1707e8574a3a98542836dbe1dc6844f9d74ffdc4318a1cda858cc700f997abc
+F117	CUL	T-S AS 44.161	990051850250205171	2	1310	2000	https://images.lib.cam.ac.uk/iiif/MS-TS-AS-00044-00161-000-00002.jp2/full/1800,/0/default.jpg	709e614fa821c5b852f9bc7d58c2e59def0e6c946f0de9a2344fba2a5efb7798
+F117	Manchester	B 2046	990053702440205171	1	1153	1536	https://luna.manchester.ac.uk/MediaManager/srvr?mediafile=/Size4/ManchesterDev-2-NA/1240/jrl0802696dc.jpg	1511bb884aee7e79d2a7dd19a5715afafff25c55264febd6fc215928821f1fc4
+F117	Manchester	B 2046	990053702440205171	2	1153	1536	https://luna.manchester.ac.uk/MediaManager/srvr?mediafile=/Size4/ManchesterDev-2-NA/1240/jrl0802697dc.jpg	d4525fae4f5bd320ac485371e0c5b72e570abf870f58557a6a6713d3e7806cb5
