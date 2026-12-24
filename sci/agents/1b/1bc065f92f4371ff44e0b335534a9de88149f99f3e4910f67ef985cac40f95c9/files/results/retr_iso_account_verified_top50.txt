@@ -1,0 +1,10 @@
+all groups: n=26  top-50 hits A=15 B=8 C=5
+   111  kept through both steps                                 5
+   110  lost when candidates were added (step 2)                3
+   100  lost when statistics changed (step 1), stays lost       7
+   000  never in the top K                                      11
+without suspect groups: n=26  top-50 hits A=15 B=8 C=5
+   111  kept through both steps                                 5
+   110  lost when candidates were added (step 2)                3
+   100  lost when statistics changed (step 1), stays lost       7
+   000  never in the top K                                      11

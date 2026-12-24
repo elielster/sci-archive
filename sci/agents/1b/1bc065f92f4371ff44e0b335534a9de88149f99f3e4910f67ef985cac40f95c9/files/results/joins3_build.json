@@ -1,0 +1,14 @@
+{
+ "docs_with_2_nli_members": 47,
+ "documents": 22,
+ "records": 49,
+ "pages": 106,
+ "dropped_in_old_keys_or_reused": 14,
+ "dropped_fewer_than_2_records_with_text": 7,
+ "dropped_same_record": 4,
+ "libraries": {
+  "BL": 27,
+  "AIU": 21,
+  "NLI": 1
+ }
+}

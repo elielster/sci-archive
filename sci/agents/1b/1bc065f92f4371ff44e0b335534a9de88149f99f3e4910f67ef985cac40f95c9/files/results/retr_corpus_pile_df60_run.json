@@ -1,0 +1,16 @@
+{
+ "cmd": [
+  "python3",
+  "-I",
+  "src/retr_corpus.py",
+  "--pile-only",
+  "--maxdf",
+  "60",
+  "--out",
+  "tracks/private/retr_corpus_pile_df60.tsv"
+ ],
+ "limit_MiB": 400.0,
+ "peak_rss_MiB": 143.3,
+ "wall_s": 2.41,
+ "status": "ok"
+}

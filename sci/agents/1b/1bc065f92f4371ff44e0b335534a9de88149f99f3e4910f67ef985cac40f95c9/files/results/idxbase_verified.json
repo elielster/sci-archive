@@ -1,0 +1,417 @@
+{
+ "strata": {
+  "all": {
+   "joins": 26,
+   "hits_at_1": 2,
+   "hits_at_3": 5,
+   "hits_at_10": 5,
+   "hits_at_50": 6,
+   "query_pages": 68,
+   "query_pages_hit10": 11,
+   "page_recall_at_10": 0.1618
+  },
+  "adjacent": {
+   "joins": 2,
+   "hits_at_1": 2,
+   "hits_at_3": 2,
+   "hits_at_10": 2,
+   "hits_at_50": 2,
+   "query_pages": 5,
+   "query_pages_hit10": 5,
+   "page_recall_at_10": 1.0
+  },
+  "non_adjacent": {
+   "joins": 24,
+   "hits_at_1": 0,
+   "hits_at_3": 3,
+   "hits_at_10": 3,
+   "hits_at_50": 4,
+   "query_pages": 63,
+   "query_pages_hit10": 6,
+   "page_recall_at_10": 0.0952
+  },
+  "gap_1": {
+   "joins": 2,
+   "hits_at_1": 2,
+   "hits_at_3": 2,
+   "hits_at_10": 2,
+   "hits_at_50": 2,
+   "query_pages": 5,
+   "query_pages_hit10": 5,
+   "page_recall_at_10": 1.0
+  },
+  "gap_2-10": {
+   "joins": 3,
+   "hits_at_1": 0,
+   "hits_at_3": 3,
+   "hits_at_10": 3,
+   "hits_at_50": 3,
+   "query_pages": 6,
+   "query_pages_hit10": 6,
+   "page_recall_at_10": 1.0
+  },
+  "gap_11-100": {
+   "joins": 1,
+   "hits_at_1": 0,
+   "hits_at_3": 0,
+   "hits_at_10": 0,
+   "hits_at_50": 1,
+   "query_pages": 2,
+   "query_pages_hit10": 0,
+   "page_recall_at_10": 0.0
+  },
+  "gap_over100": {
+   "joins": 20,
+   "hits_at_1": 0,
+   "hits_at_3": 0,
+   "hits_at_10": 0,
+   "hits_at_50": 0,
+   "query_pages": 55,
+   "query_pages_hit10": 0,
+   "page_recall_at_10": 0.0
+  },
+  "record_adjacent": {
+   "joins": 5,
+   "hits_at_1": 2,
+   "hits_at_3": 5,
+   "hits_at_10": 5,
+   "hits_at_50": 5,
+   "query_pages": 11,
+   "query_pages_hit10": 11,
+   "page_recall_at_10": 1.0
+  },
+  "record_non_adjacent": {
+   "joins": 21,
+   "hits_at_1": 0,
+   "hits_at_3": 0,
+   "hits_at_10": 0,
+   "hits_at_50": 1,
+   "query_pages": 57,
+   "query_pages_hit10": 0,
+   "page_recall_at_10": 0.0
+  },
+  "lib:unknown": {
+   "joins": 26,
+   "hits_at_1": 2,
+   "hits_at_3": 5,
+   "hits_at_10": 5,
+   "hits_at_50": 6,
+   "query_pages": 68,
+   "query_pages_hit10": 11,
+   "page_recall_at_10": 0.1618
+  },
+  "lib:unknown|adjacent": {
+   "joins": 2,
+   "hits_at_1": 2,
+   "hits_at_3": 2,
+   "hits_at_10": 2,
+   "hits_at_50": 2,
+   "query_pages": 5,
+   "query_pages_hit10": 5,
+   "page_recall_at_10": 1.0
+  },
+  "lib:unknown|non_adjacent": {
+   "joins": 24,
+   "hits_at_1": 0,
+   "hits_at_3": 3,
+   "hits_at_10": 3,
+   "hits_at_50": 4,
+   "query_pages": 63,
+   "query_pages_hit10": 6,
+   "page_recall_at_10": 0.0952
+  }
+ },
+ "groups": [
+  {
+   "group": "pgp11943",
+   "libraries": "unknown",
+   "min_gap": 2,
+   "best_rank": 2,
+   "query_pages": 2,
+   "query_pages_hit10": 2,
+   "adjacent": false,
+   "min_gap_record": 1,
+   "adjacent_record": true
+  },
+  {
+   "group": "pgp1372",
+   "libraries": "unknown",
+   "min_gap": 14,
+   "best_rank": 26,
+   "query_pages": 2,
+   "query_pages_hit10": 0,
+   "adjacent": false,
+   "min_gap_record": 13,
+   "adjacent_record": false
+  },
+  {
+   "group": "pgp1434",
+   "libraries": "unknown",
+   "min_gap": 87499,
+   "best_rank": null,
+   "query_pages": 2,
+   "query_pages_hit10": 0,
+   "adjacent": false,
+   "min_gap_record": 87498,
+   "adjacent_record": false
+  },
+  {
+   "group": "pgp1497",
+   "libraries": "unknown",
+   "min_gap": 2,
+   "best_rank": 2,
+   "query_pages": 2,
+   "query_pages_hit10": 2,
+   "adjacent": false,
+   "min_gap_record": 1,
+   "adjacent_record": true
+  },
+  {
+   "group": "pgp1560",
+   "libraries": "unknown",
+   "min_gap": 25345,
+   "best_rank": null,
+   "query_pages": 3,
+   "query_pages_hit10": 0,
+   "adjacent": false,
+   "min_gap_record": 25345,
+   "adjacent_record": false
+  },
+  {
+   "group": "pgp2094",
+   "libraries": "unknown",
+   "min_gap": 113331,
+   "best_rank": null,
+   "query_pages": 2,
+   "query_pages_hit10": 0,
+   "adjacent": false,
+   "min_gap_record": 113330,
+   "adjacent_record": false
+  },
+  {
+   "group": "pgp2126",
+   "libraries": "unknown",
+   "min_gap": 5441,
+   "best_rank": null,
+   "query_pages": 2,
+   "query_pages_hit10": 0,
+   "adjacent": false,
+   "min_gap_record": 5440,
+   "adjacent_record": false
+  },
+  {
+   "group": "pgp2136",
+   "libraries": "unknown",
+   "min_gap": 239435,
+   "best_rank": null,
+   "query_pages": 2,
+   "query_pages_hit10": 0,
+   "adjacent": false,
+   "min_gap_record": 239435,
+   "adjacent_record": false
+  },
+  {
+   "group": "pgp3188",
+   "libraries": "unknown",
+   "min_gap": 512,
+   "best_rank": null,
+   "query_pages": 2,
+   "query_pages_hit10": 0,
+   "adjacent": false,
+   "min_gap_record": 511,
+   "adjacent_record": false
+  },
+  {
+   "group": "pgp3455",
+   "libraries": "unknown",
+   "min_gap": 24654,
+   "best_rank": null,
+   "query_pages": 2,
+   "query_pages_hit10": 0,
+   "adjacent": false,
+   "min_gap_record": 24653,
+   "adjacent_record": false
+  },
+  {
+   "group": "pgp3538",
+   "libraries": "unknown",
+   "min_gap": 3697,
+   "best_rank": null,
+   "query_pages": 2,
+   "query_pages_hit10": 0,
+   "adjacent": false,
+   "min_gap_record": 3696,
+   "adjacent_record": false
+  },
+  {
+   "group": "pgp3603",
+   "libraries": "unknown",
+   "min_gap": 194,
+   "best_rank": null,
+   "query_pages": 2,
+   "query_pages_hit10": 0,
+   "adjacent": false,
+   "min_gap_record": 193,
+   "adjacent_record": false
+  },
+  {
+   "group": "pgp3903",
+   "libraries": "unknown",
+   "min_gap": 52920,
+   "best_rank": null,
+   "query_pages": 4,
+   "query_pages_hit10": 0,
+   "adjacent": false,
+   "min_gap_record": 52920,
+   "adjacent_record": false
+  },
+  {
+   "group": "pgp41783",
+   "libraries": "unknown",
+   "min_gap": 20877,
+   "best_rank": null,
+   "query_pages": 4,
+   "query_pages_hit10": 0,
+   "adjacent": false,
+   "min_gap_record": 20877,
+   "adjacent_record": false
+  },
+  {
+   "group": "pgp4276",
+   "libraries": "unknown",
+   "min_gap": 168691,
+   "best_rank": null,
+   "query_pages": 2,
+   "query_pages_hit10": 0,
+   "adjacent": false,
+   "min_gap_record": 168690,
+   "adjacent_record": false
+  },
+  {
+   "group": "pgp491",
+   "libraries": "unknown",
+   "min_gap": 318141,
+   "best_rank": null,
+   "query_pages": 4,
+   "query_pages_hit10": 0,
+   "adjacent": false,
+   "min_gap_record": 318141,
+   "adjacent_record": false
+  },
+  {
+   "group": "pgp5340",
+   "libraries": "unknown",
+   "min_gap": 2,
+   "best_rank": 2,
+   "query_pages": 2,
+   "query_pages_hit10": 2,
+   "adjacent": false,
+   "min_gap_record": 1,
+   "adjacent_record": true
+  },
+  {
+   "group": "pgp5349",
+   "libraries": "unknown",
+   "min_gap": 37039,
+   "best_rank": null,
+   "query_pages": 10,
+   "query_pages_hit10": 0,
+   "adjacent": false,
+   "min_gap_record": 37039,
+   "adjacent_record": false
+  },
+  {
+   "group": "pgp576",
+   "libraries": "unknown",
+   "min_gap": 1,
+   "best_rank": 1,
+   "query_pages": 3,
+   "query_pages_hit10": 3,
+   "adjacent": true,
+   "min_gap_record": 1,
+   "adjacent_record": true
+  },
+  {
+   "group": "pgp577",
+   "libraries": "unknown",
+   "min_gap": 1,
+   "best_rank": 1,
+   "query_pages": 2,
+   "query_pages_hit10": 2,
+   "adjacent": true,
+   "min_gap_record": 1,
+   "adjacent_record": true
+  },
+  {
+   "group": "pgp7847",
+   "libraries": "unknown",
+   "min_gap": 110123,
+   "best_rank": null,
+   "query_pages": 2,
+   "query_pages_hit10": 0,
+   "adjacent": false,
+   "min_gap_record": 110122,
+   "adjacent_record": false
+  },
+  {
+   "group": "pgp7858",
+   "libraries": "unknown",
+   "min_gap": 110149,
+   "best_rank": null,
+   "query_pages": 2,
+   "query_pages_hit10": 0,
+   "adjacent": false,
+   "min_gap_record": 110148,
+   "adjacent_record": false
+  },
+  {
+   "group": "pgp7902",
+   "libraries": "unknown",
+   "min_gap": 23271,
+   "best_rank": null,
+   "query_pages": 2,
+   "query_pages_hit10": 0,
+   "adjacent": false,
+   "min_gap_record": 23270,
+   "adjacent_record": false
+  },
+  {
+   "group": "pgp880",
+   "libraries": "unknown",
+   "min_gap": 97230,
+   "best_rank": null,
+   "query_pages": 2,
+   "query_pages_hit10": 0,
+   "adjacent": false,
+   "min_gap_record": 97229,
+   "adjacent_record": false
+  },
+  {
+   "group": "pgp985",
+   "libraries": "unknown",
+   "min_gap": 2317,
+   "best_rank": null,
+   "query_pages": 2,
+   "query_pages_hit10": 0,
+   "adjacent": false,
+   "min_gap_record": 2316,
+   "adjacent_record": false
+  },
+  {
+   "group": "pgp987",
+   "libraries": "unknown",
+   "min_gap": 55035,
+   "best_rank": null,
+   "query_pages": 2,
+   "query_pages_hit10": 0,
+   "adjacent": false,
+   "min_gap_record": 55034,
+   "adjacent_record": false
+  }
+ ],
+ "inputs": {
+  "key": "tracks/private/joins_key_verified.jsonl",
+  "window": 60,
+  "db": "data/midrash.sqlite"
+ }
+}

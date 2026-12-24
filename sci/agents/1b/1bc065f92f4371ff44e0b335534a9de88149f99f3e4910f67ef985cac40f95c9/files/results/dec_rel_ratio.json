@@ -1,0 +1,47 @@
+{
+ "decisions": "dec_full_ratio.tsv",
+ "accepted_rows": 83,
+ "distinct_record_pairs": 72,
+ "classes": {
+  "KEY_JOIN": {
+   "rows": 0,
+   "record_pairs": 0
+  },
+  "JOIN": {
+   "rows": 1,
+   "record_pairs": 1
+  },
+  "SAME_SHELF": {
+   "rows": 2,
+   "record_pairs": 2
+  },
+  "MENTIONED": {
+   "rows": 23,
+   "record_pairs": 21
+  },
+  "CO_MENTIONED": {
+   "rows": 4,
+   "record_pairs": 4
+  },
+  "ADJACENT": {
+   "rows": 5,
+   "record_pairs": 4
+  },
+  "UNLINKED": {
+   "rows": 26,
+   "record_pairs": 22
+  },
+  "NOT_IN_PGP": {
+   "rows": 13,
+   "record_pairs": 11
+  },
+  "UNRESOLVED": {
+   "rows": 9,
+   "record_pairs": 7
+  }
+ },
+ "partner_adjacent_flag": {
+  "rows": 1,
+  "record_pairs": 1
+ }
+}

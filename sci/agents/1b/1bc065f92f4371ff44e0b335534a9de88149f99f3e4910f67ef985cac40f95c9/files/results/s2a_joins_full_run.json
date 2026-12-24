@@ -1,0 +1,15 @@
+{
+ "cmd": [
+  "python3",
+  "-I",
+  "tracks/S2a/retr.py",
+  "--mod",
+  "1",
+  "--out",
+  "tracks/private/retr_s2a_full.tsv"
+ ],
+ "limit_MiB": 400.0,
+ "peak_rss_MiB": 235.9,
+ "wall_s": 749.81,
+ "status": "ok"
+}

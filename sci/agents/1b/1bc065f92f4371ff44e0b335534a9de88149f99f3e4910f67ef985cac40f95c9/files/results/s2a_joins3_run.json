@@ -1,0 +1,21 @@
+{
+ "cmd": [
+  "python3",
+  "-I",
+  "tracks/S2a/retr.py",
+  "--mod",
+  "1",
+  "--topk",
+  "50",
+  "--queries",
+  "tracks/private/joins3/pile.jsonl",
+  "--key",
+  "tracks/private/joins3_key.jsonl",
+  "--out",
+  "tracks/private/retr_s2a_joins3.tsv"
+ ],
+ "limit_MiB": 400.0,
+ "peak_rss_MiB": 162.7,
+ "wall_s": 508.98,
+ "status": "ok"
+}

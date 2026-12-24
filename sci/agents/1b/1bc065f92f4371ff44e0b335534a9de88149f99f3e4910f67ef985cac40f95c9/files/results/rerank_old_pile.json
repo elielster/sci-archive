@@ -1,0 +1,1 @@
+{"joins_with_true_candidate": 15, "retr_rank_le_1": 4, "dscore_rank_le_1": 9, "retr_rank_le_3": 8, "dscore_rank_le_3": 11, "retr_rank_le_10": 12, "dscore_rank_le_10": 13, "global_dscore_ranks_of_first_true_pairs": [79, 119, 121, 143, 164], "pairs": 60600}

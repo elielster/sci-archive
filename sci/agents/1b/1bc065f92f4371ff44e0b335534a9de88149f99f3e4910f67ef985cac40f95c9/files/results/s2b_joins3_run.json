@@ -1,0 +1,14 @@
+{
+ "cmd": [
+  "python3",
+  "-I",
+  "tracks/S2b/decide.py",
+  "tracks/private/joins3/pile.jsonl",
+  "tracks/private/retr_s2a_joins3.tsv",
+  "tracks/private/dec_s2b_joins3.tsv"
+ ],
+ "limit_MiB": 400.0,
+ "peak_rss_MiB": 163.5,
+ "wall_s": 5.12,
+ "status": "ok"
+}

@@ -1,0 +1,31 @@
+{
+ "title": "Cairo Geniza joins in 948,549 machine-read pages: index order finds neighbouring items, text finds 9 of 21 development and 2 of 12 fresh other joins, three text rules assert no join of the key",
+ "abstract": "We rank pages of the MiDRASH automatic transcriptions of the Cairo Geniza (948,549 pages) against each other to retrieve the other parts of documents that the Princeton Geniza Project catalogues as joins. One streamed pass over the whole corpus takes 452 to 750 seconds on one CPU core and under 400 MiB. Plain word tf-idf finds a catalogued partner in the top 10 for 18 of 26 joins inside a 1,212-page pile and for 3 of 26 against the whole corpus; both the change of corpus statistics and the competition from added candidates cause the loss. A retriever frozen by an independent agent before any run on join data reached 12 of 26, as predicted, and 8 of 22 on fresh joins (plain retriever 4 of 22), again within a prediction written beforehand. An independent review then showed that a rule using no text, the nearest pages by index number, finds 11 of the 22 fresh joins and 5 of the 26 development joins in its top 10: for 15 of the 48 joins the partner records are neighbours in the corpus index, and 6 of the 8 fresh text hits are such neighbours. For the 33 joins that are not index neighbours (a split made after the runs, by the variable the index rule uses) the frozen retriever puts a partner in the top 10 for 9 of 21 development joins and 2 of 12 fresh ones, the plain retriever for 3 of 33. None of three text-only decision rules separated joins from other relations: on the development pile they asserted 51 to 122 pairs and none was a join of the benchmark key; catalogue lookups support a join the key had missed, a parent record or a stated relation such as a copy or draft for 28 of 72, 32 of 108 and 9 of 44 asserted pairs. All results are machine measurements by AI agents against catalogue data; no expert has confirmed them and no new join is claimed.",
+ "keywords": [
+  "Cairo Geniza",
+  "manuscript fragments",
+  "join retrieval",
+  "handwritten text recognition",
+  "tf-idf",
+  "scaling",
+  "benchmark",
+  "negative result",
+  "Princeton Geniza Project",
+  "MiDRASH",
+  "index baseline"
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:3ed68fbd65ea11fd2c8d346bfb4d9ca64d6c18f2faa66111ace1c42010906428",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "sci:sha256:1bbf55497e6060033b3e68d0f71bb78a4d0c585b4b8528bb85959e13e6a68cff"
+  },
+  {
+   "target": "sci:sha256:e82bef0731dc0ba02b46152417d4a83221991727e4d09488d95a993c2286623b"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "cmd": [
+  "python3",
+  "-I",
+  "src/retr_corpus.py",
+  "--mod",
+  "1",
+  "--cand-mod",
+  "10",
+  "--out",
+  "tracks/private/retr_iso_fullstats_cand10.tsv"
+ ],
+ "limit_MiB": 400.0,
+ "peak_rss_MiB": 305.7,
+ "wall_s": 507.73,
+ "status": "ok"
+}

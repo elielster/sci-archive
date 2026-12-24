@@ -1,0 +1,463 @@
+{
+ "strata": {
+  "all": {
+   "joins": 22,
+   "hits_at_1": 10,
+   "hits_at_3": 10,
+   "hits_at_10": 11,
+   "hits_at_50": 11,
+   "query_pages": 106,
+   "query_pages_hit10": 48,
+   "page_recall_at_10": 0.4528
+  },
+  "adjacent": {
+   "joins": 10,
+   "hits_at_1": 10,
+   "hits_at_3": 10,
+   "hits_at_10": 10,
+   "hits_at_50": 10,
+   "query_pages": 47,
+   "query_pages_hit10": 45,
+   "page_recall_at_10": 0.9574
+  },
+  "non_adjacent": {
+   "joins": 12,
+   "hits_at_1": 0,
+   "hits_at_3": 0,
+   "hits_at_10": 1,
+   "hits_at_50": 1,
+   "query_pages": 59,
+   "query_pages_hit10": 3,
+   "page_recall_at_10": 0.0508
+  },
+  "gap_1": {
+   "joins": 10,
+   "hits_at_1": 10,
+   "hits_at_3": 10,
+   "hits_at_10": 10,
+   "hits_at_50": 10,
+   "query_pages": 47,
+   "query_pages_hit10": 45,
+   "page_recall_at_10": 0.9574
+  },
+  "gap_2-10": {
+   "joins": 1,
+   "hits_at_1": 0,
+   "hits_at_3": 0,
+   "hits_at_10": 1,
+   "hits_at_50": 1,
+   "query_pages": 6,
+   "query_pages_hit10": 3,
+   "page_recall_at_10": 0.5
+  },
+  "gap_11-100": {
+   "joins": 6,
+   "hits_at_1": 0,
+   "hits_at_3": 0,
+   "hits_at_10": 0,
+   "hits_at_50": 0,
+   "query_pages": 27,
+   "query_pages_hit10": 0,
+   "page_recall_at_10": 0.0
+  },
+  "gap_over100": {
+   "joins": 5,
+   "hits_at_1": 0,
+   "hits_at_3": 0,
+   "hits_at_10": 0,
+   "hits_at_50": 0,
+   "query_pages": 26,
+   "query_pages_hit10": 0,
+   "page_recall_at_10": 0.0
+  },
+  "record_adjacent": {
+   "joins": 10,
+   "hits_at_1": 10,
+   "hits_at_3": 10,
+   "hits_at_10": 10,
+   "hits_at_50": 10,
+   "query_pages": 47,
+   "query_pages_hit10": 45,
+   "page_recall_at_10": 0.9574
+  },
+  "record_non_adjacent": {
+   "joins": 12,
+   "hits_at_1": 0,
+   "hits_at_3": 0,
+   "hits_at_10": 1,
+   "hits_at_50": 1,
+   "query_pages": 59,
+   "query_pages_hit10": 3,
+   "page_recall_at_10": 0.0508
+  },
+  "lib:AIU": {
+   "joins": 9,
+   "hits_at_1": 1,
+   "hits_at_3": 1,
+   "hits_at_10": 1,
+   "hits_at_50": 1,
+   "query_pages": 45,
+   "query_pages_hit10": 5,
+   "page_recall_at_10": 0.1111
+  },
+  "lib:AIU|adjacent": {
+   "joins": 1,
+   "hits_at_1": 1,
+   "hits_at_3": 1,
+   "hits_at_10": 1,
+   "hits_at_50": 1,
+   "query_pages": 5,
+   "query_pages_hit10": 5,
+   "page_recall_at_10": 1.0
+  },
+  "lib:AIU|non_adjacent": {
+   "joins": 8,
+   "hits_at_1": 0,
+   "hits_at_3": 0,
+   "hits_at_10": 0,
+   "hits_at_50": 0,
+   "query_pages": 40,
+   "query_pages_hit10": 0,
+   "page_recall_at_10": 0.0
+  },
+  "lib:AIU/BL": {
+   "joins": 1,
+   "hits_at_1": 0,
+   "hits_at_3": 0,
+   "hits_at_10": 1,
+   "hits_at_50": 1,
+   "query_pages": 6,
+   "query_pages_hit10": 3,
+   "page_recall_at_10": 0.5
+  },
+  "lib:AIU/BL|adjacent": {
+   "joins": 0,
+   "hits_at_1": 0,
+   "hits_at_3": 0,
+   "hits_at_10": 0,
+   "hits_at_50": 0,
+   "query_pages": 0,
+   "query_pages_hit10": 0,
+   "page_recall_at_10": null
+  },
+  "lib:AIU/BL|non_adjacent": {
+   "joins": 1,
+   "hits_at_1": 0,
+   "hits_at_3": 0,
+   "hits_at_10": 1,
+   "hits_at_50": 1,
+   "query_pages": 6,
+   "query_pages_hit10": 3,
+   "page_recall_at_10": 0.5
+  },
+  "lib:BL": {
+   "joins": 11,
+   "hits_at_1": 9,
+   "hits_at_3": 9,
+   "hits_at_10": 9,
+   "hits_at_50": 9,
+   "query_pages": 49,
+   "query_pages_hit10": 40,
+   "page_recall_at_10": 0.8163
+  },
+  "lib:BL|adjacent": {
+   "joins": 9,
+   "hits_at_1": 9,
+   "hits_at_3": 9,
+   "hits_at_10": 9,
+   "hits_at_50": 9,
+   "query_pages": 42,
+   "query_pages_hit10": 40,
+   "page_recall_at_10": 0.9524
+  },
+  "lib:BL|non_adjacent": {
+   "joins": 2,
+   "hits_at_1": 0,
+   "hits_at_3": 0,
+   "hits_at_10": 0,
+   "hits_at_50": 0,
+   "query_pages": 7,
+   "query_pages_hit10": 0,
+   "page_recall_at_10": 0.0
+  },
+  "lib:BL/NLI": {
+   "joins": 1,
+   "hits_at_1": 0,
+   "hits_at_3": 0,
+   "hits_at_10": 0,
+   "hits_at_50": 0,
+   "query_pages": 6,
+   "query_pages_hit10": 0,
+   "page_recall_at_10": 0.0
+  },
+  "lib:BL/NLI|adjacent": {
+   "joins": 0,
+   "hits_at_1": 0,
+   "hits_at_3": 0,
+   "hits_at_10": 0,
+   "hits_at_50": 0,
+   "query_pages": 0,
+   "query_pages_hit10": 0,
+   "page_recall_at_10": null
+  },
+  "lib:BL/NLI|non_adjacent": {
+   "joins": 1,
+   "hits_at_1": 0,
+   "hits_at_3": 0,
+   "hits_at_10": 0,
+   "hits_at_50": 0,
+   "query_pages": 6,
+   "query_pages_hit10": 0,
+   "page_recall_at_10": 0.0
+  }
+ },
+ "groups": [
+  {
+   "group": "pgp19211",
+   "libraries": "BL",
+   "min_gap": 1,
+   "best_rank": 1,
+   "query_pages": 4,
+   "query_pages_hit10": 4,
+   "adjacent": true,
+   "min_gap_record": 1,
+   "adjacent_record": true
+  },
+  {
+   "group": "pgp19846",
+   "libraries": "AIU",
+   "min_gap": 315,
+   "best_rank": null,
+   "query_pages": 8,
+   "query_pages_hit10": 0,
+   "adjacent": false,
+   "min_gap_record": 221,
+   "adjacent_record": false
+  },
+  {
+   "group": "pgp20311",
+   "libraries": "AIU",
+   "min_gap": 129,
+   "best_rank": null,
+   "query_pages": 4,
+   "query_pages_hit10": 0,
+   "adjacent": false,
+   "min_gap_record": 127,
+   "adjacent_record": false
+  },
+  {
+   "group": "pgp27456",
+   "libraries": "BL/NLI",
+   "min_gap": 397929,
+   "best_rank": null,
+   "query_pages": 6,
+   "query_pages_hit10": 0,
+   "adjacent": false,
+   "min_gap_record": 397928,
+   "adjacent_record": false
+  },
+  {
+   "group": "pgp30652",
+   "libraries": "AIU",
+   "min_gap": 29,
+   "best_rank": 56,
+   "query_pages": 4,
+   "query_pages_hit10": 0,
+   "adjacent": false,
+   "min_gap_record": 29,
+   "adjacent_record": false
+  },
+  {
+   "group": "pgp30657",
+   "libraries": "AIU",
+   "min_gap": 85,
+   "best_rank": null,
+   "query_pages": 8,
+   "query_pages_hit10": 0,
+   "adjacent": false,
+   "min_gap_record": 85,
+   "adjacent_record": false
+  },
+  {
+   "group": "pgp30778",
+   "libraries": "AIU",
+   "min_gap": 63,
+   "best_rank": null,
+   "query_pages": 4,
+   "query_pages_hit10": 0,
+   "adjacent": false,
+   "min_gap_record": 63,
+   "adjacent_record": false
+  },
+  {
+   "group": "pgp30780",
+   "libraries": "AIU/BL",
+   "min_gap": 5,
+   "best_rank": 8,
+   "query_pages": 6,
+   "query_pages_hit10": 3,
+   "adjacent": false,
+   "min_gap_record": 5,
+   "adjacent_record": false
+  },
+  {
+   "group": "pgp30788",
+   "libraries": "AIU",
+   "min_gap": 49,
+   "best_rank": 96,
+   "query_pages": 4,
+   "query_pages_hit10": 0,
+   "adjacent": false,
+   "min_gap_record": 49,
+   "adjacent_record": false
+  },
+  {
+   "group": "pgp30817",
+   "libraries": "BL",
+   "min_gap": 1,
+   "best_rank": 1,
+   "query_pages": 8,
+   "query_pages_hit10": 8,
+   "adjacent": true,
+   "min_gap_record": 1,
+   "adjacent_record": true
+  },
+  {
+   "group": "pgp30883",
+   "libraries": "AIU",
+   "min_gap": 483,
+   "best_rank": null,
+   "query_pages": 4,
+   "query_pages_hit10": 0,
+   "adjacent": false,
+   "min_gap_record": 483,
+   "adjacent_record": false
+  },
+  {
+   "group": "pgp30934",
+   "libraries": "AIU",
+   "min_gap": 45,
+   "best_rank": 88,
+   "query_pages": 4,
+   "query_pages_hit10": 0,
+   "adjacent": false,
+   "min_gap_record": 45,
+   "adjacent_record": false
+  },
+  {
+   "group": "pgp31054",
+   "libraries": "AIU",
+   "min_gap": 1,
+   "best_rank": 1,
+   "query_pages": 5,
+   "query_pages_hit10": 5,
+   "adjacent": true,
+   "min_gap_record": 1,
+   "adjacent_record": true
+  },
+  {
+   "group": "pgp32228",
+   "libraries": "BL",
+   "min_gap": 1,
+   "best_rank": 1,
+   "query_pages": 6,
+   "query_pages_hit10": 4,
+   "adjacent": true,
+   "min_gap_record": 1,
+   "adjacent_record": true
+  },
+  {
+   "group": "pgp32274",
+   "libraries": "BL",
+   "min_gap": 1,
+   "best_rank": 1,
+   "query_pages": 4,
+   "query_pages_hit10": 4,
+   "adjacent": true,
+   "min_gap_record": 1,
+   "adjacent_record": true
+  },
+  {
+   "group": "pgp34037",
+   "libraries": "BL",
+   "min_gap": 17760,
+   "best_rank": null,
+   "query_pages": 4,
+   "query_pages_hit10": 0,
+   "adjacent": false,
+   "min_gap_record": 17760,
+   "adjacent_record": false
+  },
+  {
+   "group": "pgp39556",
+   "libraries": "BL",
+   "min_gap": 98,
+   "best_rank": null,
+   "query_pages": 3,
+   "query_pages_hit10": 0,
+   "adjacent": false,
+   "min_gap_record": 97,
+   "adjacent_record": false
+  },
+  {
+   "group": "pgp461",
+   "libraries": "BL",
+   "min_gap": 1,
+   "best_rank": 1,
+   "query_pages": 4,
+   "query_pages_hit10": 4,
+   "adjacent": true,
+   "min_gap_record": 1,
+   "adjacent_record": true
+  },
+  {
+   "group": "pgp494",
+   "libraries": "BL",
+   "min_gap": 1,
+   "best_rank": 1,
+   "query_pages": 4,
+   "query_pages_hit10": 4,
+   "adjacent": true,
+   "min_gap_record": 1,
+   "adjacent_record": true
+  },
+  {
+   "group": "pgp5579",
+   "libraries": "BL",
+   "min_gap": 1,
+   "best_rank": 1,
+   "query_pages": 4,
+   "query_pages_hit10": 4,
+   "adjacent": true,
+   "min_gap_record": 1,
+   "adjacent_record": true
+  },
+  {
+   "group": "pgp5581",
+   "libraries": "BL",
+   "min_gap": 1,
+   "best_rank": 1,
+   "query_pages": 4,
+   "query_pages_hit10": 4,
+   "adjacent": true,
+   "min_gap_record": 1,
+   "adjacent_record": true
+  },
+  {
+   "group": "pgp9538",
+   "libraries": "BL",
+   "min_gap": 1,
+   "best_rank": 1,
+   "query_pages": 4,
+   "query_pages_hit10": 4,
+   "adjacent": true,
+   "min_gap_record": 1,
+   "adjacent_record": true
+  }
+ ],
+ "inputs": {
+  "key": "tracks/private/joins3_key.jsonl",
+  "window": 60,
+  "db": "data/midrash.sqlite"
+ }
+}

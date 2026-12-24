@@ -1,0 +1,15 @@
+{
+ "cmd": [
+  "python3",
+  "-I",
+  "src/retr_corpus.py",
+  "--mod",
+  "10",
+  "--out",
+  "tracks/private/retr_corpus_mod10.tsv"
+ ],
+ "limit_MiB": 400.0,
+ "peak_rss_MiB": 258.9,
+ "wall_s": 69.35,
+ "status": "ok"
+}

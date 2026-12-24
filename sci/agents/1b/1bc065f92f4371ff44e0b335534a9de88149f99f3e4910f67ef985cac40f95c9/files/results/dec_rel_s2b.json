@@ -1,0 +1,47 @@
+{
+ "decisions": "dec_s2b_full.tsv",
+ "accepted_rows": 51,
+ "distinct_record_pairs": 44,
+ "classes": {
+  "KEY_JOIN": {
+   "rows": 0,
+   "record_pairs": 0
+  },
+  "JOIN": {
+   "rows": 0,
+   "record_pairs": 0
+  },
+  "SAME_SHELF": {
+   "rows": 1,
+   "record_pairs": 1
+  },
+  "MENTIONED": {
+   "rows": 9,
+   "record_pairs": 8
+  },
+  "CO_MENTIONED": {
+   "rows": 0,
+   "record_pairs": 0
+  },
+  "ADJACENT": {
+   "rows": 3,
+   "record_pairs": 2
+  },
+  "UNLINKED": {
+   "rows": 28,
+   "record_pairs": 25
+  },
+  "NOT_IN_PGP": {
+   "rows": 9,
+   "record_pairs": 7
+  },
+  "UNRESOLVED": {
+   "rows": 1,
+   "record_pairs": 1
+  }
+ },
+ "partner_adjacent_flag": {
+  "rows": 0,
+  "record_pairs": 0
+ }
+}

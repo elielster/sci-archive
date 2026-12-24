@@ -1,0 +1,36 @@
+{
+ "queries": 1212,
+ "queries_with_partner": 68,
+ "join_groups": 26,
+ "pairs_seen": 60600,
+ "true_pairs_seen": 48,
+ "joins_with_true_candidate": 15,
+ "accepted": 83,
+ "accepted_true": 0,
+ "precision": 0.0,
+ "joins_asserted_correctly": 0,
+ "queries_with_accept": 83,
+ "partnerless_queries_with_accept": 81,
+ "partner_queries_with_only_wrong_accept": 2,
+ "ranking_p99": {
+  "true_pairs": 0,
+  "joins": 0,
+  "pairs_listed": 0
+ },
+ "ranking_p95": {
+  "true_pairs": 0,
+  "joins": 0,
+  "pairs_listed": 0
+ },
+ "ranking_p90": {
+  "true_pairs": 0,
+  "joins": 0,
+  "pairs_listed": 0
+ },
+ "ranking_p50": {
+  "true_pairs": 0,
+  "joins": 0,
+  "pairs_listed": 0
+ },
+ "true_pairs_before_first_unlabelled": 0
+}
