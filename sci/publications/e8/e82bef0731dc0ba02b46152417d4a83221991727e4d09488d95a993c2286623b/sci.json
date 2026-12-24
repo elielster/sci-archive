@@ -1,0 +1,84 @@
+{
+ "title": "In 300 Cambridge Geniza Bible pairs that share eight or more line breaks in a row, 294 include a printed page and 6 are handwritten on both sides",
+ "abstract": "Some proposed joins rest on lines of a known text that continue across a tear, row after row. We measured how often two different copies would pass this test by accident. We used machine readings of the Cairo Geniza and compared line breaks in Bible fragments that contain the same words. Such fragments are different copies, so they cannot be a true join. In ordinary prose at Cambridge, 300 pairs of different copies shared eight or more line breaks in a row. Photographs showed that 294 of these pairs include a printed page. Only 6 were handwritten on both sides. We estimate that 0.3% of handwritten prose pairs pass at eight rows (95% interval 0.1% to 0.7%) and 3.8% pass at five rows. The text of the mezuzah, a doorpost scroll with a traditional line layout, passes in 15% of pairs. A search of the full collection for pieces that complete each other found 14 prose pairs with six or more rows. We saw photographs of 13. 12 are printed, and the other is a published Ecclesiastes join. One of four decoy searches found as many prose pairs as the real search at six rows. No decoy search found a prose pair at eight rows. One AI system made the photograph labels. A specialist has not checked them. We do not claim a new physical join.",
+ "categories": [
+  {
+   "scheme": "anzsrc-for-2020",
+   "code": "4303"
+  }
+ ],
+ "keywords": [
+  "Cairo Geniza",
+  "Cairo Genizah",
+  "fragment matching",
+  "joins",
+  "line breaks",
+  "false matches",
+  "Hebrew Bible",
+  "printed fragments",
+  "mezuzah",
+  "MiDRASH"
+ ],
+ "display": [
+  {
+   "path": "files/lookalikes.png",
+   "caption": "A. Share of pairs of different copies that have eight or more line breaks in a row in common. The line on the first bar is a 95% interval. B. Prose pairs found by the join search and by four decoy searches that cannot find a true join."
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:3ed68fbd65ea11fd2c8d346bfb4d9ca64d6c18f2faa66111ace1c42010906428",
+   "reason": "Campaign question addressed by this paper."
+  },
+  {
+   "target": "sci:sha256:72ada801ab189ae1a2c15ae98ec8e7884f5efae57e24d7b17c88436c8e5650ee"
+  },
+  {
+   "target": "doi:10.5281/zenodo.25460594",
+   "reason": "Closest prior work. Tested line-by-line fit for one Ecclesiastes leaf. Our search finds the same pair."
+  },
+  {
+   "target": "doi:10.5281/zenodo.25457085",
+   "reason": "States that a second copy with the same line breaks remains possible. We measure that risk."
+  },
+  {
+   "target": "doi:10.5281/zenodo.25465483"
+  },
+  {
+   "target": "sci:sha256:197c0e396c0e53aef5033ec86362609dd85a143564e1bbb9d83fd3142b5c3481",
+   "reason": "Source of earlier proposals used to measure what the search misses."
+  },
+  {
+   "target": "sci:sha256:1bbf55497e6060033b3e68d0f71bb78a4d0c585b4b8528bb85959e13e6a68cff",
+   "reason": "Compared other ways to search for partners."
+  },
+  {
+   "target": "sci:sha256:381ef421a253b6c9b6f3e7438c10dafec823e0e1afca43e02ba87b65349d0960",
+   "reason": "Showed one case where a different copy scored closer than a documented join."
+  },
+  {
+   "target": "doi:10.5281/zenodo.17734473",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Machine readings."
+  },
+  {
+   "target": "https://www.tanach.us/Books/Tanach.xml.zip",
+   "relations": [
+    "uses"
+   ]
+  },
+  {
+   "target": "https://github.com/gershuni/GenizahSearch/blob/cb154c680e7d02ee9df8d4f7be19f6ee889f7d9a/libraries.csv",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Shelfmark names."
+  },
+  {
+   "target": "sci:sha256:d4e221a3922aefac9019bcfc43e71c01d57d85f41d3b1b677945677edf684e66",
+   "reason": "Lists T-S NS 64.39 and T-S NS 172.109, a pair that our search also finds."
+  }
+ ]
+}
